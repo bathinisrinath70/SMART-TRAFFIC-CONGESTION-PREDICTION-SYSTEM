@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Traffic Prediction</title>
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚦 Smart Traffic Prediction</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number"
+name="avg_speed"
+placeholder="Average Speed"
+required>
+
+<input type="number"
+name="vehicle_count"
+placeholder="Vehicle Count"
+required>
+
+<input type="number"
+name="sensor_density"
+placeholder="Sensor Density"
+required>
+
+<input type="number"
+name="signal_delay"
+placeholder="Signal Delay"
+required>
+
+<input type="number"
+name="road_occupancy"
+placeholder="Road Occupancy"
+required>
+
+<select name="weather">
+<option value="0">Sunny</option>
+<option value="1">Rainy</option>
+<option value="2">Foggy</option>
+</select>
+
+<select name="time_day">
+<option value="0">Morning</option>
+<option value="1">Afternoon</option>
+<option value="2">Evening</option>
+<option value="3">Night</option>
+</select>
+
+<button type="submit">
+Predict Traffic
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

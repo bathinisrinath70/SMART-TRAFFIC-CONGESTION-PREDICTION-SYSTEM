@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚦 Traffic Prediction Result</h1>
+
+    <div class="result-box">
+
+        <h2>Status</h2>
+
+        <div class="result">
+            {{ result }}
+        </div>
+
+    </div>
+
+    <a href="/">🔄 Predict Again</a>
+
+</div>
+
+</body>
+</html>
